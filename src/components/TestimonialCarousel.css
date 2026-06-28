@@ -1,0 +1,121 @@
+.testimonial-carousel {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.carousel-btn {
+  background-color: var(--color-gray-50);
+  color: var(--color-primary);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.carousel-btn.prev {
+  left: -24px;
+}
+
+.carousel-btn.next {
+  right: -24px;
+}
+
+.carousel-btn:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-content {
+  text-align: center;
+  flex-grow: 1;
+  padding: 0 2rem;
+  animation: fadeIn 0.5s ease;
+}
+
+.quote-icon {
+  color: var(--color-gray-200);
+  margin-bottom: 1rem;
+}
+
+.stars {
+  color: var(--color-secondary);
+  display: flex;
+  justify-content: center;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-text {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.testimonial-name {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.testimonial-role {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--color-gray-200);
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background-color: var(--color-secondary);
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .carousel-container {
+    padding: 2rem 1.5rem;
+  }
+  
+  .carousel-btn {
+    display: none;
+  }
+  
+  .testimonial-text {
+    font-size: 1.1rem;
+  }
+}
