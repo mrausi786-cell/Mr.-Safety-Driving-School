@@ -63,7 +63,7 @@ const Footer = () => {
             </li>
             <li>
               <MapPin size={18} className="text-secondary" />
-              <span>Servicing Major Suburbs, Australia</span>
+              <span>Servicing Dandenong, Melbourne</span>
             </li>
           </ul>
         </div>

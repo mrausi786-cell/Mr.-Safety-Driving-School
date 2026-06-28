@@ -25,7 +25,7 @@ const Home = () => {
     },
     {
       title: "What areas do you service?",
-      content: "We cover most major suburbs. Please contact us with your specific location or check our online booking system for availability in your area."
+      content: "We cover Dandenong and most surrounding suburbs in Melbourne. Please contact us with your specific location or check our online booking system for availability in your area."
     }
   ];
 

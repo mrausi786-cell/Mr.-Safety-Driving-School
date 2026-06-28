@@ -19,7 +19,7 @@ const FAQ = () => {
     },
     {
       title: "What areas do you service?",
-      content: "We cover most major suburbs across our service area. If you're unsure whether we cover your specific location, please give us a call or send an inquiry through our contact form."
+      content: "We cover Dandenong and most surrounding suburbs in Melbourne. If you're unsure whether we cover your specific location, please give us a call or send an inquiry through our contact form."
     },
     {
       title: "Can overseas drivers book lessons?",

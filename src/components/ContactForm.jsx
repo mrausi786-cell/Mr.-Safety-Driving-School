@@ -76,7 +76,7 @@ const ContactForm = ({ isBooking = false }) => {
                 </div>
                 <div className="form-group">
                   <label htmlFor="suburb">Pickup Suburb *</label>
-                  <input type="text" id="suburb" name="suburb" value={formData.suburb} onChange={handleChange} required placeholder="e.g. Parramatta" />
+                  <input type="text" id="suburb" name="suburb" value={formData.suburb} onChange={handleChange} required placeholder="e.g. Dandenong" />
                 </div>
               </div>
               

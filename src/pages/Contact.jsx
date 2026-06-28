@@ -48,7 +48,7 @@ const Contact = () => {
                 <MapPin size={24} className="info-icon" />
                 <div>
                   <h3>Service Area</h3>
-                  <p>Covering major suburbs across Australia</p>
+                  <p>Covering Dandenong and surrounding suburbs in Melbourne</p>
                 </div>
               </div>
               
@@ -72,7 +72,7 @@ const Contact = () => {
       <section style={{ height: '400px', width: '100%' }}>
         <iframe 
           title="Service Area Map"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.871576435017!2d151.20699021520993!3d-33.86881968065624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12ae401e8b983f%3A0x5017d681632ccc0!2sSydney%20NSW!5e0!3m2!1sen!2sau!4v1654123456789!5m2!1sen!2sau" 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25164.789126388434!2d145.1979435!3d-37.9863261!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad613a00f2e21b3%3A0x5045675218ce2f0!2sDandenong%20VIC%203175!5e0!3m2!1sen!2sau!4v1700000000000!5m2!1sen!2sau" 
           width="100%" 
           height="100%" 
           style={{ border: 0 }} 
